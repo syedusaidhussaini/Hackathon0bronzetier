@@ -1,0 +1,8 @@
+2026-02-25 22:29:41,578 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-02-25 22:29:41,578 - FilesystemWatcher - INFO - Vault path: ..
+2026-02-25 22:29:41,578 - FilesystemWatcher - INFO - Drop folder: ..\Inbox\Drop
+2026-02-25 22:29:41,580 - FilesystemWatcher - INFO - Watching folder: ..\Inbox\Drop
+2026-02-25 22:34:47,496 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-02-25 22:34:47,496 - FilesystemWatcher - INFO - Vault path: ..
+2026-02-25 22:34:47,497 - FilesystemWatcher - INFO - Drop folder: ..\Inbox\Drop
+2026-02-25 22:34:47,499 - FilesystemWatcher - INFO - Watching folder: ..\Inbox\Drop

@@ -1,0 +1,137 @@
+2026-02-25 22:44:12,172 - Orchestrator - INFO - Starting Orchestrator in continuous mode
+2026-02-25 22:44:12,172 - Orchestrator - INFO - Vault path: ..
+2026-02-25 22:44:12,173 - Orchestrator - INFO - Check interval: 30s
+2026-02-25 22:44:12,174 - Orchestrator - INFO - Found 2 pending items
+2026-02-25 22:44:12,174 - Orchestrator - INFO - Triggering Claude Code with prompt: Process these pending items in the Needs_Action folder: FILE_testing_file_20260225_223847.md, FILE_t...
+2026-02-25 22:44:12,202 - Orchestrator - ERROR - Claude Code command not found: claude
+2026-02-25 22:44:12,202 - Orchestrator - ERROR - Make sure Claude Code is installed: npm install -g @anthropic/claude-code
+2026-02-25 22:44:12,203 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:44:42,205 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:45:12,206 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:45:42,210 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:46:12,212 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:46:42,361 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:47:12,414 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:47:42,417 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:48:12,419 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:48:42,420 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:49:12,423 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:49:42,426 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:50:12,428 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:50:42,435 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:50:55,307 - Orchestrator - INFO - Orchestrator stopped by user
+2026-02-25 22:50:57,939 - Orchestrator - INFO - Starting Orchestrator in continuous mode
+2026-02-25 22:50:57,940 - Orchestrator - INFO - Vault path: ..
+2026-02-25 22:50:57,940 - Orchestrator - INFO - Check interval: 30s
+2026-02-25 22:50:57,941 - Orchestrator - INFO - Found 1 pending items
+2026-02-25 22:50:57,942 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these pending items in the Needs_Action folder: FILE_testing_file_20260225_223847.md
+
+For ea...
+2026-02-25 22:50:57,953 - Orchestrator - ERROR - Qwen Code command not found: qwen
+2026-02-25 22:50:57,954 - Orchestrator - ERROR - Make sure Qwen Code is installed and configured
+2026-02-25 22:50:57,955 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:51:03,621 - Orchestrator - INFO - Orchestrator stopped by user
+2026-02-25 22:55:33,912 - Orchestrator - INFO - Starting Orchestrator in continuous mode
+2026-02-25 22:55:33,913 - Orchestrator - INFO - Vault path: ..
+2026-02-25 22:55:33,913 - Orchestrator - INFO - Check interval: 30s
+2026-02-25 22:55:33,914 - Orchestrator - INFO - Found 1 pending items
+2026-02-25 22:55:33,915 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these pending items in the Needs_Action folder: FILE_testing_file_20260225_223847.md
+
+For ea...
+2026-02-25 22:55:33,926 - Orchestrator - ERROR - Qwen Code command not found: qwen
+2026-02-25 22:55:33,926 - Orchestrator - ERROR - Make sure Qwen Code is installed and configured
+2026-02-25 22:55:33,927 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:55:43,888 - Orchestrator - INFO - Orchestrator stopped by user
+2026-02-25 22:55:57,946 - Orchestrator - INFO - Starting Orchestrator in continuous mode
+2026-02-25 22:55:57,947 - Orchestrator - INFO - Vault path: ..
+2026-02-25 22:55:57,947 - Orchestrator - INFO - Check interval: 30s
+2026-02-25 22:55:57,948 - Orchestrator - INFO - Found 1 pending items
+2026-02-25 22:55:57,949 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these pending items in the Needs_Action folder: FILE_testing_file_20260225_223847.md
+
+For ea...
+2026-02-25 22:55:57,961 - Orchestrator - ERROR - Qwen Code command not found: qwen
+2026-02-25 22:55:57,962 - Orchestrator - ERROR - Make sure Qwen Code is installed and configured
+2026-02-25 22:55:57,963 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:56:00,602 - Orchestrator - INFO - Orchestrator stopped by user
+2026-02-25 22:56:03,795 - Orchestrator - INFO - Starting Orchestrator in continuous mode
+2026-02-25 22:56:03,796 - Orchestrator - INFO - Vault path: ..
+2026-02-25 22:56:03,796 - Orchestrator - INFO - Check interval: 30s
+2026-02-25 22:56:03,797 - Orchestrator - INFO - Found 1 pending items
+2026-02-25 22:56:03,798 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these pending items in the Needs_Action folder: FILE_testing_file_20260225_223847.md
+
+For ea...
+2026-02-25 22:56:03,810 - Orchestrator - ERROR - Qwen Code command not found: qwen
+2026-02-25 22:56:03,811 - Orchestrator - ERROR - Make sure Qwen Code is installed and configured
+2026-02-25 22:56:03,811 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:56:33,814 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:57:03,815 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:57:33,816 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:57:40,868 - Orchestrator - INFO - Found 1 pending items
+2026-02-25 22:57:40,868 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these pending items in the Needs_Action folder: FILE_testing_file_20260225_223847.md
+
+For ea...
+2026-02-25 22:58:03,819 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:58:23,360 - Orchestrator - INFO - Qwen Code completed successfully
+2026-02-25 22:58:23,362 - Orchestrator - ERROR - Error updating dashboard: 'charmap' codec can't decode byte 0x8f in position 1336: character maps to <undefined>
+2026-02-25 22:58:33,821 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:58:52,367 - Orchestrator - INFO - Found 1 pending items
+2026-02-25 22:58:52,368 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these pending items in the Needs_Action folder: FILE_testing_file_20260225_223847.md
+
+For ea...
+2026-02-25 22:59:03,824 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:59:33,826 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 22:59:35,464 - Orchestrator - INFO - Qwen Code completed successfully
+2026-02-25 22:59:35,469 - Orchestrator - INFO - Dashboard updated: 1 pending, 0 completed
+2026-02-25 23:00:03,827 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 23:00:33,828 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 23:01:03,831 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 23:01:23,590 - Orchestrator - INFO - Found 1 pending items
+2026-02-25 23:01:23,590 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these pending items in the Needs_Action folder: FILE_testing_file_20260225_223847.md
+
+For ea...
+2026-02-25 23:01:33,833 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 23:01:59,579 - Orchestrator - INFO - Qwen Code completed successfully
+2026-02-25 23:01:59,580 - Orchestrator - INFO - Dashboard updated: 1 pending, 0 completed
+2026-02-25 23:02:03,835 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 23:02:25,211 - Orchestrator - INFO - Found 1 pending items
+2026-02-25 23:02:25,211 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these pending items in the Needs_Action folder: FILE_testing_file_20260225_223847.md
+
+For ea...
+2026-02-25 23:02:33,837 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 23:03:03,839 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 23:03:09,008 - Orchestrator - INFO - Qwen Code completed successfully
+2026-02-25 23:03:09,009 - Orchestrator - INFO - Dashboard updated: 1 pending, 0 completed
+2026-02-25 23:03:33,842 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 23:04:03,845 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 23:04:33,847 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 23:05:03,849 - Orchestrator - WARNING - Dashboard.md not found
+2026-02-25 23:05:28,635 - Orchestrator - INFO - Orchestrator stopped by user
+2026-02-25 23:05:31,117 - Orchestrator - INFO - Found 1 pending items
+2026-02-25 23:05:31,118 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these pending items in the Needs_Action folder: FILE_testing_file_20260225_223847.md
+
+For ea...
+2026-02-25 23:10:13,833 - Orchestrator - INFO - Found 1 pending items
+2026-02-25 23:10:13,833 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these pending items in the Needs_Action folder: FILE_testing_file_20260225_223847.md
+
+For ea...
+2026-02-25 23:11:08,968 - Orchestrator - INFO - Qwen Code completed successfully
+2026-02-25 23:11:08,970 - Orchestrator - INFO - Dashboard updated: 1 pending, 0 awaiting approval, 0 completed
+2026-02-25 23:13:36,504 - Orchestrator - INFO - Starting Orchestrator in continuous mode
+2026-02-25 23:13:36,504 - Orchestrator - INFO - Vault path: ..
+2026-02-25 23:13:36,505 - Orchestrator - INFO - Check interval: 30s
+2026-02-25 23:13:36,505 - Orchestrator - INFO - Found 1 pending items
+2026-02-25 23:13:36,506 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these pending items in the Needs_Action folder: FILE_testing_file_20260225_223847.md
+
+For ea...
+2026-02-25 23:14:22,865 - Orchestrator - INFO - Qwen Code completed successfully
+2026-02-25 23:14:22,867 - Orchestrator - INFO - Dashboard updated: 1 pending, 0 awaiting approval, 0 completed
+2026-02-25 23:14:52,869 - Orchestrator - INFO - Found 1 pending items
+2026-02-25 23:14:52,870 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these pending items in the Needs_Action folder: FILE_testing_file_20260225_223847.md
+
+For ea...
+2026-02-25 23:15:44,938 - Orchestrator - INFO - Qwen Code completed successfully
+2026-02-25 23:15:44,940 - Orchestrator - INFO - Dashboard updated: 1 pending, 0 awaiting approval, 0 completed
+2026-02-25 23:16:14,941 - Orchestrator - INFO - Found 1 pending items
+2026-02-25 23:16:14,941 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these pending items in the Needs_Action folder: FILE_testing_file_20260225_223847.md
+
+For ea...
